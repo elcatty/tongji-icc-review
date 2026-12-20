@@ -461,6 +461,14 @@ textarea.area:focus{outline:2px solid color-mix(in srgb,var(--accent) 45%, trans
 .match-explain{margin-top:8px; background:var(--surface); border-color:var(--line)}
 .match-explain > summary{font-size:12px; padding:7px 2px; color:var(--accent-2)}
 .match-explain .fold-body{padding-bottom:8px}
+@media (max-width:480px){
+  .top-inner{padding:9px 12px; gap:8px}
+  .brand{gap:7px}
+  .brand-title{font-size:13px; letter-spacing:0}
+  .cds{gap:5px}
+  .cd{min-width:54px; padding:4px 6px}
+  .icon-btn{width:34px; height:34px}
+}
 @media (max-width:380px){
   .brand-title{font-size:13.5px}
   .cd{min-width:58px; padding:4px 7px}
@@ -717,7 +725,7 @@ window.__DATA__ = {"title": "跨文化交际 · 期末复习", "generated": "202
   function headerHTML() {
     var d1 = DATA.exam.dates[0], d2 = DATA.exam.dates[1];
     return '<header class="top"><div class="top-inner">' +
-      '<div class="brand"><div class="logo">IC</div><div><div class="brand-title">跨文化交际</div><div class="brand-sub">期末复习</div></div></div>' +
+      '<div class="brand"><div class="logo">IC</div><div><div class="brand-title">同济跨文化交际复习</div><div class="brand-sub">期末复习</div></div></div>' +
       '<div class="cds">' + cdBlock(d1.date, '笔试', '') + cdBlock(d2.date, '口试', 'oral') + '</div>' +
       '<button class="icon-btn" data-act="theme" aria-label="切换主题" title="切换浅色/深色">' + (S.theme === 'dark' ? '☀️' : '🌙') + '</button>' +
       '</div></header>';
@@ -762,7 +770,7 @@ window.__DATA__ = {"title": "跨文化交际 · 期末复习", "generated": "202
     return '' +
       '<section class="card hero">' +
       '<div class="eyebrow">Intercultural Communication</div>' +
-      '<h1>把这本书，读薄一点。<span class="zh">跨文化交际 · 期末复习</span></h1>' +
+      '<h1>把这本书，读薄一点。<span class="zh">同济跨文化交际复习</span></h1>' +
       '<p>六章教材 · 51 道判断 · 34 道配对 · 28 道口试话题 · 10 个论文题目。以课本和教学计划为准，课后习题原题优先。</p>' +
       '<div class="count-row">' +
       '<div class="count-box"><b>' + dayBig('2026-12-22') + '</b><span>12/22 笔试 + 论文</span></div>' +
